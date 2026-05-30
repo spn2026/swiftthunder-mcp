@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "swiftthunder-next": {
+      "command": "swiftthunder-mcp"
+    }
+  }
+}

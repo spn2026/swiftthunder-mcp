@@ -1,0 +1,32 @@
+name: "Bug Report"
+description: "报告 SwiftThunder-Next MCP Server 的 Bug"
+title: "[Bug] "
+labels: ["bug"]
+
+body:
+  - type: input
+    id: description
+    attributes:
+      label: "Bug 描述"
+      description: "简明描述 Bug"
+      placeholder: "例如：predict_subsidence 工具返回异常值"
+    validations:
+      required: true
+  
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "复现步骤"
+      description: "如何触发这个 Bug"
+      placeholder: |
+        1. 调用 predict_subsidence 工具
+        2. 输入 x=..., y=...
+        3. 观察到...
+    validations:
+      required: true
+  
+  - type: input
+    id: environment
+    attributes:
+      label: "环境"
+      placeholder: "Python 3.13, Windows 11, mcp 1.0.0"
